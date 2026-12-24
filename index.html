@@ -383,13 +383,14 @@
     <!-- 主打 YouTube 影片 (RWD 16:9 容器) -->
     <div class="max-w-4xl mx-auto mb-10">
         <div class="relative w-full aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900">
-            <!-- ⚠️ 請把下方的 dQw4w9WgXcQ 換成你的 YouTube 影片 ID -->
+            <!-- 已修正：移除多餘的 selection-tag 並加上 referrerpolicy 以支援 GitHub Pages -->
             <iframe 
                 src="https://www.youtube.com/embed/mGhkPRV5kQo"
                 title="玄奘大傳系所實戰精華" 
                 class="absolute inset-0 w-full h-full"
                 frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen>
             </iframe>
         </div>
