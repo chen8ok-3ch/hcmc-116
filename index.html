@@ -372,7 +372,75 @@
             </div>
 
             <!-- 學校優勢與亮點數據 (來自簡報 P.30, 31, 38) -->
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <!-- 新增：影音實戰精華與現場花絮 -->
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold tracking-widest uppercase text-hcu-orange bg-orange-100 px-3 py-1 rounded-full">ON AIR & GALLERY</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-hcu-navy mt-3">直擊現場：影音實戰精華</h2>
+        <p class="text-slate-600 mt-2 text-base">不聽空話，直接看玄奘大傳同學在賽事轉播、片場與空拍現場的真實畫面。</p>
+    </div>
+
+    <!-- 主打 YouTube 影片 (RWD 16:9 容器) -->
+    <div class="max-w-4xl mx-auto mb-10">
+        <div class="relative w-full aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900">
+            <!-- ⚠️ 請把下方的 dQw4w9WgXcQ 換成你的 YouTube 影片 ID -->
+            <iframe 
+                src="https://youtu.be/mGhkPRV5kQo?si=LF44Nw7lLGcKnXfP" 
+                title="玄奘大傳系所實戰精華" 
+                class="absolute inset-0 w-full h-full"
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        <p class="text-center text-xs text-slate-500 mt-3 font-medium">▲ 116 學年度玄奘大傳系形象與賽事轉播精華影片</p>
+    </div>
+
+    <!-- 4 張實戰花絮照片牆 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- 照片 1 -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-md bg-slate-900 aspect-[4/3]">
+            <img src="images/broadcast.jpg" alt="賽事轉播現場" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent flex items-end p-4">
+                <div>
+                    <span class="px-2 py-0.5 bg-red-600 text-white text-[10px] font-bold rounded">LIVE</span>
+                    <h3 class="text-white font-bold text-sm mt-1">全國大型賽事多機轉播</h3>
+                </div>
+            </div>
+        </div>
+        <!-- 照片 2 -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-md bg-slate-900 aspect-[4/3]">
+            <img src="images/drone.jpg" alt="無人機空拍考照" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent flex items-end p-4">
+                <div>
+                    <span class="px-2 py-0.5 bg-sky-500 text-white text-[10px] font-bold rounded">DRONE</span>
+                    <h3 class="text-white font-bold text-sm mt-1">民航局無人機考照訓練</h3>
+                </div>
+            </div>
+        </div>
+        <!-- 照片 3 -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-md bg-slate-900 aspect-[4/3]">
+            <img src="images/studio.jpg" alt="全媒體直播中心" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent flex items-end p-4">
+                <div>
+                    <span class="px-2 py-0.5 bg-amber-500 text-white text-[10px] font-bold rounded">STUDIO</span>
+                    <h3 class="text-white font-bold text-sm mt-1">全媒體直播中心副控室</h3>
+                </div>
+            </div>
+        </div>
+        <!-- 照片 4 -->
+        <div class="group relative rounded-2xl overflow-hidden shadow-md bg-slate-900 aspect-[4/3]">
+            <img src="images/film.jpg" alt="紀錄片與影展拍攝" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent flex items-end p-4">
+                <div>
+                    <span class="px-2 py-0.5 bg-purple-600 text-white text-[10px] font-bold rounded">FILM</span>
+                    <h3 class="text-white font-bold text-sm mt-1">紀錄片實拍與影展放映</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
                 <div class="bg-gradient-to-r from-hcu-navy to-hcu-blue rounded-3xl p-8 md:p-12 text-white shadow-xl">
                     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
                         <div class="lg:col-span-1 space-y-3">
