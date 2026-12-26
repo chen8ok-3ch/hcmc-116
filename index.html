@@ -494,7 +494,25 @@
                     <p class="text-slate-600 leading-relaxed mb-8">
                         玄奘擁有校內「全媒體直播中心」，更長期與各項基層運動協會合作，將學生帶到全國大型運動賽事第一線（如全中運網球決賽、卡巴迪、全大運、臺北大巨蛋職棒轉播）。你不是只看老師示範，而是親自上陣把節目「播出去」！
                     </p>
-
+                    <!-- 賽事轉播：左圖右影片雙欄排版 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+    <!-- 左邊：現場照片 -->
+    <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm aspect-video bg-slate-100">
+        <img src="images/sports-live.jpg" alt="玄奘大傳賽事轉播團隊" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+    </div>
+    <!-- 右邊：YouTube 賽事轉播片段 -->
+    <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-sm aspect-video bg-slate-900">
+        <!-- ⚠️ 請把下方的影片 ID 換成你們的轉播影片 -->
+        <iframe 
+            src="https://www.youtube.com/embed/qtpIJ_ltnlc" 
+            title="賽事轉播實錄" 
+            class="absolute inset-0 w-full h-full"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
                     <!-- 一場賽事需要哪些傳播人 (6大崗位) -->
                     <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
                         <h3 class="text-lg font-black text-hcu-navy mb-4 flex items-center gap-2">
@@ -793,47 +811,74 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
                 
                 <!-- 四大專業空間與器材庫 (簡報 P.22-25 & PDF P.3) -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center shrink-0">
-                            <i data-lucide="tv" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-black text-hcu-navy">全媒體直播中心與副控室</h3>
-                            <p class="text-sm text-slate-600 mt-1 leading-relaxed">配置完整多機導播切換台、專業成音控台與主播台，學生可直接在校內模擬並執行高畫質 Live 節目製播。</p>
-                        </div>
-                    </div>
+               <!-- 四大專業空間與器材庫 (簡報 P.22-25 & PDF P.3) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-                            <i data-lucide="box" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-black text-hcu-navy">虛擬攝影棚專業教室</h3>
-                            <p class="text-sm text-slate-600 mt-1 leading-relaxed">標準綠幕攝影棚結合即時虛擬場景合成系統，讓學生體驗新世代電視台與數位內容製作的即時特效合成。</p>
-                        </div>
-                    </div>
+    <!-- 卡片 1：全媒體直播中心與副控室 -->
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="h-48 w-full overflow-hidden bg-slate-100">
+            <img src="images/facility-live.jpg" alt="全媒體直播中心與副控室" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6 flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                <i data-lucide="tv" class="w-6 h-6"></i>
+            </div>
+            <div>
+                <h3 class="text-lg font-black text-hcu-navy">全媒體直播中心與副控室</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">配置完整多機導播切換台、專業成音控台與主播台，學生可直接在校內模擬並執行高畫質 Live 節目製播。</p>
+            </div>
+        </div>
+    </div>
 
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center shrink-0">
-                            <i data-lucide="headphones" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-black text-hcu-navy">專業錄音室與數位音樂工作站</h3>
-                            <p class="text-sm text-slate-600 mt-1 leading-relaxed">專業隔音錄音室與多軌混音工作站，支援廣播劇錄製、Podcast、電影配音、擬音 (Foley) 與原創影視配樂。</p>
-                        </div>
-                    </div>
+    <!-- 卡片 2：虛擬攝影棚專業教室 -->
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="h-48 w-full overflow-hidden bg-slate-100">
+            <img src="images/facility-virtual.jpg" alt="虛擬攝影棚專業教室" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6 flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                <i data-lucide="box" class="w-6 h-6"></i>
+            </div>
+            <div>
+                <h3 class="text-lg font-black text-hcu-navy">虛擬攝影棚專業教室</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">標準綠幕攝影棚結合即時虛擬場景合成系統，讓學生體驗新世代電視台與數位內容製作的即時特效合成。</p>
+            </div>
+        </div>
+    </div>
 
-                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
-                            <i data-lucide="camera" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-black text-hcu-navy">海量器材庫免費借用</h3>
-                            <p class="text-sm text-slate-600 mt-1 leading-relaxed">擁有<strong>高畫質攝影機 26 部、單眼相機 54 部（含其他機型共 62 部）、穩定器、收音組，以及 2kg–15kg 各式主流航拍機</strong>供學生拍片借用。</p>
-                        </div>
-                    </div>
-                </div>
+    <!-- 卡片 3：專業錄音室與數位音樂工作站 -->
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="h-48 w-full overflow-hidden bg-slate-100">
+            <img src="images/facility-audio.jpg" alt="專業錄音室與數位音樂工作站" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6 flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center shrink-0">
+                <i data-lucide="headphones" class="w-6 h-6"></i>
+            </div>
+            <div>
+                <h3 class="text-lg font-black text-hcu-navy">專業錄音室與數位音樂工作站</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">專業隔音錄音室與多軌混音工作站，支援廣播劇錄製、Podcast、電影配音、擬音 (Foley) 與原創影視配樂。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 卡片 4：海量器材庫免費借用 -->
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+        <div class="h-48 w-full overflow-hidden bg-slate-100">
+            <img src="images/facility-gear.jpg" alt="海量器材庫免費借用" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6 flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                <i data-lucide="camera" class="w-6 h-6"></i>
+            </div>
+            <div>
+                <h3 class="text-lg font-black text-hcu-navy">海量器材庫免費借用</h3>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">擁有<strong>高畫質攝影機 26 部、單眼相機 54 部（含其他機型共 62 部）、穩定器、收音組，以及 2kg–15kg 各式主流航拍機</strong>供學生拍片借用。</p>
+            </div>
+        </div>
+    </div>
+
+</div>
 
                 <!-- 指標產學合作：愛爾達體育台深度合作 (簡報 P.7 & 8) -->
                 <div class="bg-gradient-to-br from-hcu-navy to-[#163b63] text-white rounded-3xl p-8 md:p-10 shadow-xl">
